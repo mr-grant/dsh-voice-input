@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "TinyASR voice input",
+    "description": "Local TinyASR speech recognition provider for the official Voice Input plugin. Models are downloaded from the pinned TelegramMessenger/TinyASR release and verified before use. Enable Voice Input first, then choose TinyASR in its settings."
+  }
+}

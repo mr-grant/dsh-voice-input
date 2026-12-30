@@ -1,0 +1,10 @@
+- insert:
+    - id: speech-to-text-tinyasr
+      name: '@mr-grant/dsh-voice-input'
+      config:
+        providerId: tinyasr-local
+        pack: en-ru-uk
+        dataRoot: !!js dshHomePath('speech-to-text', 'tinyasr')
+        # Required absolute path to the platform-specific native worker binary.
+        # Replace this placeholder in the profile's cordis.patch.yml override.
+        workerPath: '<absolute-path-to-tinyasr-worker>'
